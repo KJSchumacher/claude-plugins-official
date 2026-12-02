@@ -5,11 +5,13 @@ Vergleichstag: 20.11.2026 · Datenstand: 28.11.2026, 06:00 CET · Währung: EUR
 
 > **Demo-Hinweis:** Ausschließlich synthetische Daten. Nicht für reale Produktions-, Wartungs- oder Produktsicherheitsentscheidungen verwenden.
 
+> **Sicherheit zuerst – EOL-B / MWO-2711:** F217 ist ein elektrischer Antriebs-Trip; die Anlage enthält gespeicherte elektrische und hydraulische Energie. Arbeiten daran nur durch autorisierte Instandhaltung nach betrieblichem Lockout/Tagout, Druckentlastung und verifizierter Energiefreiheit. Keine Arbeiten unter Spannung und keine Überbrückung von Schutzfunktionen. Dies ist keine Sicherheitsfreigabe. Das synthetische DT-300-Demomanual ist keine reale Serviceanweisung.
+
 ## Kurzfazit
 
 - **491 von 550 geplanten Gutteilen** (89,27 %; −59 Stück) und 11 Ausschuss. Gegenüber dem 20.11. sank die Gutmenge um 5 Stück und die Planerfüllung um 0,91 Prozentpunkte.
 - **Standort-OEE 80,19 %** gegenüber 80,93 % am 20.11. Die Verfügbarkeit fiel um 3,84 Prozentpunkte; Leistung und Qualität verbesserten sich.
-- **149 Minuten Stillstand**, davon 105 Minuten F217 an EOL-B. Das offene Instandhaltungs-Ticket meldet einen kontrollierten Wiederanlauf, aber keine verifizierte dauerhafte Reparatur.
+- **149 Minuten Stillstand**, davon 105 Minuten F217 an EOL-B. Der Diagnoseentwurf bleibt beratend: MWO-2711 ist offen; ein kontrollierter Wiederanlauf ist dokumentiert, aber keine verifizierte dauerhafte Reparatur.
 - Geschätzte Ausschuss- und Stillstandskosten: **769,93 €**, gegenüber 643,80 € am Vergleichstag (+126,13 €).
 - Drei Arbeitsaufträge vom 27.11. sind im ERP noch offen (zusammen 59 Stück bis zur WO-Menge). Darüber hinaus weist der Auftragsabgleich **802 Stück auf bereits vergangenen Kundenwunschterminen** aus; die 178 Stück mit Termin 28.11. sind heute fällig.
 
@@ -86,7 +88,38 @@ Der EOL-B-Engpass ist unmittelbar: die ersten drei reservierten Tage lassen nur 
 
 ## Separate offene Qualität-/Instandhaltungshinweise
 
-- **EOL-B / F217:** Stillstand 27.11. 19:10–20:55 (105 min). MWO-2711 steht am Datenstand auf OPEN; kontrollierter Wiederanlauf um 20:55 nach qualifizierten Prüfungen, jedoch keine dauerhafte Reparatur dokumentiert. Das ist kein offener Stillstand im MES-Zeitfenster, sondern eine offene Ursachen-/Abstellmaßnahme.
+- **EOL-B / F217 – Diagnoseentwurf, Stand 28.11.2026 06:00 CET:** MES erfasst DT-1127-B-S2 am 27.11. von 19:10 bis 20:55 (105 min, Schicht S2); Historian und CMMS stimmen für den Trip um 19:10 überein. Nach qualifizierten Prüfungen wurde um 20:55 ein kontrollierter Wiederanlauf freigegeben. Der MES-Stillstand ist beendet; MWO-2711 bleibt OPEN und die Ursache ist nicht bestätigt.
+
+  **Abgleich und Berichtszählung:** MES-Zeile DT-1127-B-S2 und Diagnose MWO-2711 wurden nach Anlage plus Startzeit abgeglichen (EOL-B, 27.11. 19:10 CET); der Stillstand ist **einmal gezählt** und bleibt die vorhandene 105-Minuten-F217-Zeile. Die Diagnose ergänzt diese Zeile, erzeugt keinen zweiten Stillstand. Damit bleibt die bereits ausgewiesene F217-Kostenschätzung von 280,00 € unverändert.
+
+  **Historian:** Der Export umfasst 121 Messpunkte für WO-1127-B-S2 von 17:00 bis 21:00 CET. Zwischen 17:00 und dem Trip stiegen Öltemperatur von 46,93 auf 66,82 °C, Filter-Differenzdruck von 0,59 auf 2,22 bar und Motorstrom von 9,98 auf 15,61 A; Vibration änderte sich nur von 1,49 auf 1,63 mm/s. Um 19:10 ist F217/TRIPPED protokolliert. Nach dem Wiederanlauf zeigen die Messungen um 20:56–21:00 weiterhin etwa 66,8–67,2 °C, 2,19–2,28 bar und 15,71–15,86 A bei niedriger Vibration. Das stützt eine fortbestehende Belastung, beweist aber keine Ursache. Die Werte der Manual-Seite sind nur **synthetische Demo-Warnschwellen** (60 °C, 1,8 bar, 15 A, Vibration 3,5 mm/s), nicht für eine reale Freigabe geeignet.
+
+  **Rangfolge der Hypothesen** (alle unbestätigt; die zwei vorherigen EOL-B-Wartungsaufträge im Export sind MWO-1811 und MWO-2311):
+
+  1. **Rücklauffilter eingeschränkt / hoher Rücklaufdruck – führend, mittlere Konfidenz.**
+     - **Evidenz:** Der Differenzdruck stieg vor dem Trip stark an und lag zuletzt über der Demo-Warnschwelle. Bei MWO-1811 (18.11., derselbe Fehlercode F217) wurde nach Abkühlung zurückgesetzt, der Filter aber nicht geprüft. MWO-2311 (23.11.) dokumentiert, dass der Differenzdruck nicht gemessen und mangels Ersatzfilter nichts gewechselt wurde; der wöchentliche Differenzdruck-Check ist laut PM-Plan seit 23.11. überfällig. Das passt auch zur Manual-Fehlersuche (S. 1), die bei erhöhtem Differenzdruck eine Filterrestriktion favorisiert.
+     - **Erstprüfung:** Nach sicherer Isolation und Druckentlastung Differenzdruck mit unabhängig geprüftem Messmittel feststellen und autorisiert Filter/Anzeige auf Restriktion prüfen.
+     - **Erwartete Abhilfe / Reparaturpfad:** Nur bei bestätigter Restriktion Filter nach freigegebenem Wartungsverfahren ersetzen, Ursache/Ölzustand prüfen und dokumentierten Funktionstest durchführen.
+
+  2. **Antriebs-/elektrische Überlast oder Schutz-/Antriebsfehler – möglich, mittlere bis niedrige Konfidenz.**
+     - **Evidenz:** F217 trat erneut auf; Motorstrom stieg vor dem Trip und blieb nach dem kontrollierten Neustart erhöht. MWO-1811 beschreibt einen intermittierenden Antriebs-Überlastfall, der lediglich nach Abkühlung zurückgesetzt wurde. Das Manual nennt einen Antriebsfehler als mögliche Ursache.
+     - **Erstprüfung:** Ereignis-/Fehlerspeicher und elektrische Verbindungen durch autorisierte Instandhaltung im freigeschalteten Zustand prüfen; Messwerte mit unabhängig geeignetem Prüfmittel bestätigen.
+     - **Erwartete Abhilfe / Reparaturpfad:** Befundabhängig Antrieb/Schutzgerät instand setzen oder fachgerecht einstellen; anschließend dokumentierte Abnahme und überwachten Funktionstest durchführen.
+
+  3. **Kühlleistungsverlust – nachrangige Hypothese, niedrige Konfidenz.**
+     - **Evidenz:** Die Temperatur stieg vor dem Trip; das Manual nennt Kühlverlust als Möglichkeit. Der gleichzeitig hohe Differenzdruck macht eine reine Kühlursache weniger passend. Kein passender früherer Wartungsbefund belegt diese Hypothese; sie bleibt eine Datenhypothese.
+     - **Erstprüfung:** Nach sicherer Isolation den Kühlkreislauf/Wärmetauscher auf Durchfluss, Verschmutzung und Funktion prüfen und Temperatur unabhängig verifizieren.
+     - **Erwartete Abhilfe / Reparaturpfad:** Nur einen bestätigten Kühlungsfehler beheben und danach Temperatur und Differenzdruck unter freigegebenen Bedingungen überwachen.
+
+  **Historien-/Textprüfung:** MWO-1811 und MWO-2311 enthalten jeweils konkrete, unterschiedliche EOL-B-Befunde. Die exakten Freitexte aller vier Wartungszeilen (EOL-A/B) sind unterschiedlich; es wurde kein wiederverwendeter Textbaustein als anlagenspezifischer Befund gewertet. Das Anlagenregister weist EOL-A und EOL-B als DT-300 aus; der EOL-A-Vergleichsauftrag MWO-2511 ist eine PM-Arbeit ohne F217-Befund.
+
+  **Quellen:** `03_MES/downtime_events_2026-11-16_27.csv` (DT-1127-B-S2); `07_Historian/sensor_history_EOLA_EOLB.csv` und `clock_sync_checks.csv`; `06_CMMS/maintenance_work_orders.csv`, `technician_note_2026-11-27_EOL-B.txt`, `pm_plan.csv` und `asset_register.csv`; `09_Documents/Maintenance/DEMO_DT300_troubleshooting.pdf`, S. 1 (synthetisches Demomanual). Alle Exporte haben den angegebenen Datenstand 28.11.2026 06:00 CET.
+
+  **Nächste Prüfschritte:** Ereignisdaten und Trends sichern; keine weiteren Reset-/Bypassversuche. Autorisierte Instandhaltung soll unter betrieblicher Energiefreischaltung zunächst Filter/Differenzdruck prüfen, danach bei unauffälligem Filter Kühlung und Antrieb getrennt untersuchen. Ein weiterer kontrollierter Lauf erfordert dokumentierte Prüfkriterien und engmaschige Überwachung; bei erneutem Trip abbrechen und nach Standortverfahren eskalieren. Keine dieser Prüfungen oder Freigaben ist durch diesen Bericht erfolgt.
+
+  **PM-Entwurf für die Planung:** Den überfälligen wöchentlichen Rücklauffilter-Differenzdruck-Check wieder in den fälligen Zustand bringen, Messwert und Grenzwertprüfung dokumentieren und einen passenden Ersatzfilter verfügbar halten. Das ist eine Empfehlung, keine Änderung des CMMS-Plans.
+
+  **Übergabestatus:** Diagnose advisory; führende Ursache „Rücklauffilterrestriktion“ vorgeschlagen, nicht bestätigt. Technikerschritt **pending** (Bestätigung/Korrektur durch Instandhaltung steht aus); das Aggregat ist laut Export nach kontrolliertem Wiederanlauf in RUN, der Vorfall bleibt aber in MWO-2711 offen. CMMS- und Historian-Daten sind statische Exporte mit Stand 28.11.2026 06:00 CET; kein Live-Zugriff. Es wurde ausschließlich dieser Berichts-Output ergänzt, keine Quelldatei und kein Wartungsauftrag geändert.
 - **LOT-1126-A-S1 / D-SD-410:** QMS-Notiz meldet bei einer erweiterten Nachprüfung 3 von 6 Rückstellteilen oberhalb der Ölverlustgrenze; die Ursache ist nicht festgestellt. Der Kunden-Trace nennt 40 ausgelieferte Teile (8 installiert, 32 beim Wareneingang) sowie weitere 10 im Transit. Die Notiz fordert Disposition; laut Trace ist noch keine Kundennachricht versandt. Diese Ausnahme betrifft den 26.11.-Auftrag und ändert die historische MES-Gutmenge/OEE vom 27.11. nicht.
 
 ## Rechen- und Datenhinweise
