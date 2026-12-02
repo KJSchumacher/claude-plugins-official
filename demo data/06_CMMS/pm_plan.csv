@@ -1,0 +1,4 @@
+asset_id,task,interval_days,last_completed,next_due,status,owner
+EOL-B,Hydraulic return filter differential pressure check,7,2026-11-16,2026-11-23,OVERDUE,Maintenance
+EOL-B,Oil level / visual check,7,2026-11-23,2026-11-30,CURRENT,Maintenance
+EOL-A,Force reference and fixture check,7,2026-11-25,2026-12-02,CURRENT,Maintenance

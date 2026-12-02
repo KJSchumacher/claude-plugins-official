@@ -1,0 +1,41 @@
+production_wo,part_number,part_revision,sales_order,qty_ordered,qty_completed,qty_scrap,due_date,status,closed_date,close_reason,actual_material_cost,actual_labor_cost,actual_burden_cost,actual_subcontract_cost,currency,uom,as_of
+WO-1116-A-S1,D-SD-410,B,SO-1116-A-S1,145,136,3,2026-11-16,CLOSED,2026-11-16,shift lot closed short; sales backlog tracked separately,2740.52,795.64,707.23,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1116-A-S2,D-SD-410,B,SO-1116-A-S2,145,135,2,2026-11-16,CLOSED,2026-11-16,shift lot closed short; sales backlog tracked separately,2701.09,784.19,697.06,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1116-B-S1,D-SD-620,C,SO-1116-B-S1,130,128,1,2026-11-16,CLOSED,2026-11-16,shift lot closed short; sales backlog tracked separately,3479.13,1010.07,897.84,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1116-B-S2,D-SD-620,C,SO-1116-B-S2,130,123,2,2026-11-16,CLOSED,2026-11-16,shift lot closed short; sales backlog tracked separately,3371.25,978.75,870.0,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1117-A-S1,D-SD-410,B,SO-1117-A-S1,145,127,1,2026-11-17,CLOSED,2026-11-17,shift lot closed short; sales backlog tracked separately,2523.65,732.67,651.26,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1117-A-S2,D-SD-410,B,SO-1117-A-S2,145,141,1,2026-11-17,CLOSED,2026-11-17,shift lot closed short; sales backlog tracked separately,2799.67,812.81,722.5,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1117-B-S1,D-SD-620,C,SO-1117-B-S1,130,116,3,2026-11-17,CLOSED,2026-11-17,shift lot closed short; sales backlog tracked separately,3209.43,931.77,828.24,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1117-B-S2,D-SD-620,C,SO-1117-B-S2,130,118,4,2026-11-17,CLOSED,2026-11-17,shift lot closed short; sales backlog tracked separately,3290.34,955.26,849.12,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1118-A-S1,D-SD-410,B,SO-1118-A-S1,145,137,3,2026-11-18,CLOSED,2026-11-18,shift lot closed short; sales backlog tracked separately,2760.24,801.36,712.32,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1118-A-S2,D-SD-410,B,SO-1118-A-S2,145,139,3,2026-11-18,CLOSED,2026-11-18,shift lot closed short; sales backlog tracked separately,2799.67,812.81,722.5,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1118-B-S1,D-SD-620,C,SO-1118-B-S1,130,126,2,2026-11-18,CLOSED,2026-11-18,shift lot closed short; sales backlog tracked separately,3452.16,1002.24,890.88,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1118-B-S2,D-SD-620,C,SO-1118-B-S2,130,118,4,2026-11-18,CLOSED,2026-11-18,shift lot closed short; sales backlog tracked separately,3290.34,955.26,849.12,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1119-A-S1,D-SD-410,B,SO-1119-A-S1,145,122,4,2026-11-19,CLOSED,2026-11-19,shift lot closed short; sales backlog tracked separately,2484.22,721.22,641.09,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1119-A-S2,D-SD-410,B,SO-1119-A-S2,145,131,4,2026-11-19,CLOSED,2026-11-19,shift lot closed short; sales backlog tracked separately,2661.66,772.74,686.88,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1119-B-S1,D-SD-620,C,SO-1119-B-S1,130,119,4,2026-11-19,CLOSED,2026-11-19,shift lot closed short; sales backlog tracked separately,3317.31,963.09,856.08,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1119-B-S2,D-SD-620,C,SO-1119-B-S2,130,120,1,2026-11-19,CLOSED,2026-11-19,shift lot closed short; sales backlog tracked separately,3263.37,947.43,842.16,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1120-A-S1,D-SD-410,B,SO-1120-A-S1,145,139,3,2026-11-20,CLOSED,2026-11-20,shift lot closed short; sales backlog tracked separately,2799.67,812.81,722.5,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1120-A-S2,D-SD-410,B,SO-1120-A-S2,145,131,3,2026-11-20,CLOSED,2026-11-20,shift lot closed short; sales backlog tracked separately,2641.94,767.02,681.79,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1120-B-S1,D-SD-620,C,SO-1120-B-S1,130,113,3,2026-11-20,CLOSED,2026-11-20,shift lot closed short; sales backlog tracked separately,3128.52,908.28,807.36,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1120-B-S2,D-SD-620,C,SO-1120-B-S2,130,113,3,2026-11-20,CLOSED,2026-11-20,shift lot closed short; sales backlog tracked separately,3128.52,908.28,807.36,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1123-A-S1,D-SD-410,B,SO-1123-A-S1,145,139,2,2026-11-23,CLOSED,2026-11-23,shift lot closed short; sales backlog tracked separately,2779.96,807.08,717.41,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1123-A-S2,D-SD-410,B,SO-1123-A-S2,145,139,2,2026-11-23,CLOSED,2026-11-23,shift lot closed short; sales backlog tracked separately,2779.96,807.08,717.41,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1123-B-S1,D-SD-620,C,SO-1123-B-S1,130,129,4,2026-11-23,CLOSED,2026-11-23,shift lot closed short; sales backlog tracked separately,3587.01,1041.39,925.68,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1123-B-S2,D-SD-620,C,SO-1123-B-S2,130,114,2,2026-11-23,CLOSED,2026-11-23,shift lot closed short; sales backlog tracked separately,3128.52,908.28,807.36,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1124-A-S1,D-SD-410,B,SO-1124-A-S1,145,131,2,2026-11-24,CLOSED,2026-11-24,shift lot closed short; sales backlog tracked separately,2622.23,761.29,676.7,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1124-A-S2,D-SD-410,B,SO-1124-A-S2,145,143,2,2026-11-24,CLOSED,2026-11-24,shift lot closed short; sales backlog tracked separately,2858.82,829.98,737.76,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1124-B-S1,D-SD-620,C,SO-1124-B-S1,130,114,1,2026-11-24,CLOSED,2026-11-24,shift lot closed short; sales backlog tracked separately,3101.55,900.45,800.4,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1124-B-S2,D-SD-620,C,SO-1124-B-S2,130,117,4,2026-11-24,CLOSED,2026-11-24,shift lot closed short; sales backlog tracked separately,3263.37,947.43,842.16,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1125-A-S1,D-SD-410,B,SO-1125-A-S1,145,142,2,2026-11-25,CLOSED,2026-11-25,shift lot closed short; sales backlog tracked separately,2839.1,824.26,732.67,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1125-A-S2,D-SD-410,B,SO-1125-A-S2,145,127,3,2026-11-25,CLOSED,2026-11-25,shift lot closed short; sales backlog tracked separately,2563.08,744.12,661.44,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1125-B-S1,D-SD-620,C,SO-1125-B-S1,130,122,3,2026-11-25,CLOSED,2026-11-25,shift lot closed short; sales backlog tracked separately,3371.25,978.75,870.0,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1125-B-S2,D-SD-620,C,SO-1125-B-S2,130,129,1,2026-11-25,CLOSED,2026-11-25,shift lot closed short; sales backlog tracked separately,3506.1,1017.9,904.8,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1126-A-S1,D-SD-410,B,SO-1126-A-S1,145,120,0,2026-11-26,CLOSED,2026-11-26,shift lot closed short; sales backlog tracked separately,2365.92,686.88,610.56,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1126-A-S2,D-SD-410,B,SO-1126-A-S2,145,129,2,2026-11-26,CLOSED,2026-11-26,shift lot closed short; sales backlog tracked separately,2582.8,749.84,666.53,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1126-B-S1,D-SD-620,C,SO-1126-B-S1,130,127,4,2026-11-26,CLOSED,2026-11-26,shift lot closed short; sales backlog tracked separately,3533.07,1025.73,911.76,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1126-B-S2,D-SD-620,C,SO-1126-B-S2,130,111,4,2026-11-26,CLOSED,2026-11-26,shift lot closed short; sales backlog tracked separately,3101.55,900.45,800.4,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1127-A-S1,D-SD-410,B,SO-1127-A-S1,145,134,4,2026-11-27,OPEN,,,2720.81,789.91,702.14,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1127-A-S2,D-SD-410,B,SO-1127-A-S2,145,127,3,2026-11-27,OPEN,,,2563.08,744.12,661.44,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1127-B-S1,D-SD-620,C,SO-1127-B-S1,130,130,1,2026-11-27,CLOSED,2026-11-27,,3533.07,1025.73,911.76,0,EUR,EA,2026-11-28T06:00:00+01:00
+WO-1127-B-S2,D-SD-620,C,SO-1127-B-S2,130,100,3,2026-11-27,OPEN,,,2777.91,806.49,716.88,0,EUR,EA,2026-11-28T06:00:00+01:00

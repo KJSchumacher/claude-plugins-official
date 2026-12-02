@@ -1,0 +1,2 @@
+# DEMO-CUST-01 | quality agreement QA-001 rev A
+Section 4.1: Supplier shall notify customer quality within 24 clock hours of confirmed customer exposure, including weekends. Initial notification: part/revision, lot, shipments, suspect quantity, risk, containment proposal and next update. Section 4.2: Interim 8D within five working days; final effectiveness only after verification. No liability or technical acceptance implied. DAP demo receiving dock, EUR, net 30. All fictional.

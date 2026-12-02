@@ -1,0 +1,5 @@
+maintenance_wo,asset_id,opened_at,closed_at,status,type,fault_code,close_out_notes,technician,as_of
+MWO-1811,EOL-B,2026-11-18T09:00:00+01:00,2026-11-18T09:20:00+01:00,CLOSED,CORRECTIVE,F217,Intermittent drive overload; reset after cooling. Filter not inspected; no part replaced.,TECH-01,2026-11-28T06:00:00+01:00
+MWO-2311,EOL-B,2026-11-23T05:00:00+01:00,2026-11-23T05:40:00+01:00,CLOSED,PM,,Visual inspection; oil level OK. Differential pressure gauge not read; spare filter not available.,TECH-02,2026-11-28T06:00:00+01:00
+MWO-2511,EOL-A,2026-11-25T05:00:00+01:00,2026-11-25T05:30:00+01:00,CLOSED,PM,,"Fixture verified, force reference passed, no changes to rod surface process.",TECH-02,2026-11-28T06:00:00+01:00
+MWO-2711,EOL-B,2026-11-27T19:10:00+01:00,,OPEN,CORRECTIVE,F217,19:10 drive trip; 20:55 shift lead approved controlled restart after qualified checks; investigation open; no permanent repair verified.,TECH-03,2026-11-28T06:00:00+01:00

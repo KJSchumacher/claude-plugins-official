@@ -1,0 +1,5 @@
+variant_id,base_part,base_revision,wall_mm,outer_diameter_mm,length_mm,volume_mm3,mass_kg,status,cad_verified
+V01,D-TUBE-46,B,1.8,46,250,62486.3,0.491,manual_surrogate,False
+V02,D-TUBE-46,B,2.0,46,250,69115.0,0.543,manual_surrogate,False
+V03,D-TUBE-46,B,2.2,46,250,75681.0,0.594,manual_surrogate,False
+V04,D-TUBE-46,B,2.4,46,250,82184.1,0.645,manual_surrogate,False

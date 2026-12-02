@@ -1,0 +1,5 @@
+criterion,weight_pct,direction,hard_limit
+mass,30,lower,<=0.65 kg
+peak_stress,25,lower,<=180 MPa
+fatigue_safety_factor,25,higher,>=1.5
+cost,20,lower,<=10 EUR

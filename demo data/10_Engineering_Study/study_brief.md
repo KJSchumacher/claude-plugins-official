@@ -1,0 +1,2 @@
+# Lightweight tube design | DEMO-TS-01
+Base: D-TUBE-46 rev B; vary wall 1.8, 2.0, 2.2, 2.4 mm, fixed OD and length. CAD unavailable. Manifest is manually computed shell geometry, no regenerated CAD documents. Stress/fatigue estimates are deliberately synthetic, not FEA. Compare options using weights and hard limits; min-max scale each criterion to 0-10 across the four evaluated options, higher is better; disqualify hard-limit failures independently, run weight sensitivity. No approval or physical release. Engineer confirmation required for any further design work.

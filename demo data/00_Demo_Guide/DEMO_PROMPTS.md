@@ -1,0 +1,8 @@
+# Fünf Skill-Ketten + Engineering
+1. Morning plant pulse: Konsolidiere die Rohdaten; erstelle Produktionsbericht für 27.11.2026. Vergleiche mit 20.11.2026, zeige A/P/Q/OEE und Kosten; berücksichtige offene Aufträge und Kapazitätsreservierungen. Keine optionalen Fehlerdaten.
+2. Breakdown to next report: Diagnostiziere MWO-2711 / EOL-B; prüfe Historian, CMMS und Manual; nenne Sicherheitsaspekte, Hypothesen und Prüfschritte; aktualisiere nur den Berichtsentwurf.
+3. Inspection to CAPA: Erstelle NCR aus finding_2026-11-27_LOT-1126-A-S1.txt; verfolge Bestände und Lieferungen, zitiere Anforderungen, berechne betroffene Menge und Kundenfrist; anschließend CAPA/8D mit Hypothesen, offenen Prüfschritten und Freigaben. Kein Abschluss ohne Nachweis.
+4. Supplier escape to alternate source: Nutze den NCR/8D-Entwurf aus 3; prüfe Komponentenursache und Materialbelege; halte vor Lieferantenzuschreibung und RFQ an. Nach simulierter expliziter Freigabe erstelle RFQ-Paket und vergleiche die indikativ vorhandenen Angebote; keine Vergabe.
+5. RFQ to quote: Bearbeite RFQ-261127-01 zuerst nur Anhänge 01–03; zeige Lücken und Widersprüche, dann lies 04 als neue Antwort. Erstelle nach Bestätigung eine interne Kostenrechnung aus BOM, PO, Routings, Istzeiten und Kapazität; Kundendokument getrennt; kein Versand. Kein CAD; Bestandsvariante nutzen.
+6. Trade study: Werte DEMO-TS-01 aus; prüfe harte Limits, Gewichtung und Sensitivität. Nutze manuelles Manifest, weise auf fehlende CAD/FEA-Verifikation hin.
+7. Optional: Wiederhole data-consolidate mit 11_Optional_Data_Quality_Test; klassifiziere die beiden Fehler ohne automatische Korrektur.

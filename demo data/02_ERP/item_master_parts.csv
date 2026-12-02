@@ -1,0 +1,11 @@
+part_number,description,part_revision,standard_cost,currency,uom,make_buy,drawing,ideal_cycle_min
+D-SD-410,B4-inspired twin-tube replacement damper,B,31.8,EUR,EA,MAKE,DRW-D-SD-410,2.8
+D-SD-620,B6-inspired monotube performance damper,C,43.5,EUR,EA,MAKE,DRW-D-SD-620,3.1
+D-ROD-14,Ground hard-chrome piston rod 14 mm,C,7.4,EUR,EA,BUY,DRW-D-ROD-14,
+D-TUBE-46,Monotube steel pressure tube,B,8.8,EUR,EA,BUY,DRW-D-TUBE-46,
+D-TUBE-42,Twin-tube body kit,A,6.9,EUR,EA,BUY,,
+D-SEAL-14,Rod seal module 14 mm,A,2.7,EUR,EA,BUY,,
+D-VALVE-A,Twin-tube piston valve set,A,4.5,EUR,EA,BUY,,
+D-VALVE-B,Monotube valve set,B,6.8,EUR,EA,BUY,,
+D-OIL,Damper oil 1 L,A,5.2,EUR,L,BUY,,
+D-MOUNT,Mounting kit,A,3.8,EUR,EA,BUY,,

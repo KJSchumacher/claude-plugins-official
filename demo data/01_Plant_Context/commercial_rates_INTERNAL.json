@@ -1,0 +1,22 @@
+{
+  "currency": "EUR",
+  "labor_eur_per_hour": 36,
+  "machine_eur_per_hour": {
+    "WC-PREP": 22,
+    "WC-ASSY-A": 28,
+    "WC-ASSY-B": 32,
+    "WC-A": 45,
+    "WC-B": 55,
+    "WC-PACK": 15
+  },
+  "downtime_cost_eur_per_hour": {
+    "EOL-A": 120,
+    "EOL-B": 160
+  },
+  "target_margin_pct_of_sales": 22,
+  "packaging_eur_per_unit": 1.2,
+  "setup_labor_eur_per_hour": 36,
+  "valid_from": "2026-11-16",
+  "confirmed_by": "synthetic demo profile only",
+  "internal_only": true
+}

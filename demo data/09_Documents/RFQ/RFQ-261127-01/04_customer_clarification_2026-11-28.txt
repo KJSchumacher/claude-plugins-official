@@ -1,0 +1,3 @@
+From: buyer@demo-mobility.example
+Date: 2026-11-28T05:30:00+01:00
+RFQ-261127-01: pilot quantity is 120 EA (150 in technical attachment was a typo). Individual carton. Warranty 24 months from delivery, subject to commercial approval. DAP, net 60 requested; please state alternative. No changed drawing or specification.

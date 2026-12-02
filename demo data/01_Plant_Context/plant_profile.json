@@ -1,0 +1,118 @@
+{
+  "site": "DEMO-DE-01",
+  "fictional": true,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "snapshot_as_of": "2026-11-28T06:00:00+01:00",
+  "production_day_start": "06:00",
+  "shifts": [
+    {
+      "id": "S1",
+      "start": "06:00",
+      "end": "14:00",
+      "break_min": 30
+    },
+    {
+      "id": "S2",
+      "start": "14:00",
+      "end": "22:00",
+      "break_min": 30
+    }
+  ],
+  "systems": {
+    "ERP": "DEMO ERP file export",
+    "MES": "DEMO MES file export",
+    "QMS": "DEMO QMS file export",
+    "CMMS": "DEMO CMMS file export",
+    "Historian": "DEMO Historian file export",
+    "Planning": "DEMO planning export",
+    "PLM": "DEMO PLM file library",
+    "CAD": "none (2D drawings only)",
+    "Documents": "local folder"
+  },
+  "source_clocks": {
+    "MES": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    },
+    "QMS": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    },
+    "CMMS": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    },
+    "Historian": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    },
+    "ERP": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    },
+    "Planning": {
+      "timezone": "Europe/Berlin",
+      "zone_aware": true,
+      "clock_skew_max_seconds": 2
+    }
+  },
+  "oee": {
+    "scheduled_min_per_shift": 480,
+    "excluded_break_min": 30,
+    "downtime_events_are_within_planned_time": true,
+    "ideal_cycle_source": "item_master_parts.csv",
+    "thresholds_pct": {
+      "green": 85,
+      "amber": 70
+    }
+  },
+  "location_mapping": {
+    "FG-HOLD": "finished_goods",
+    "FG-AVAILABLE": "finished_goods",
+    "WIP-PACK": "wip_at_machine",
+    "DELIVERED less installed": "at_customer",
+    "IN_TRANSIT": "in_transit",
+    "qty_installed_confirmed": "installed_at_customer"
+  },
+  "quality_notification_hours": 24,
+  "work_centers": {
+    "WC-PREP": "component prep",
+    "WC-ASSY-A": "line A assembly",
+    "WC-ASSY-B": "line B assembly",
+    "WC-A": "EOL-A",
+    "WC-B": "EOL-B",
+    "WC-PACK": "packing"
+  },
+  "constraints": {
+    "rod_diameter_mm": [
+      10,
+      18
+    ],
+    "tube_diameter_mm": [
+      38,
+      55
+    ],
+    "tube_length_mm": [
+      150,
+      400
+    ],
+    "processes": [
+      "assembly",
+      "oil fill",
+      "EOL test",
+      "pack"
+    ],
+    "outside_processes": [
+      "purchased rod grinding and chrome plating"
+    ],
+    "standard_payment_terms": "net 30",
+    "max_pilot_lot": 500
+  },
+  "approvals": "human only; no actual outbound or system writes"
+}

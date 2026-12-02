@@ -1,0 +1,5 @@
+variant_id,mass_kg,peak_stress_MPa,fatigue_safety_factor,estimated_unit_cost_eur,source
+V01,0.491,197,1.32,7.85,"synthetic illustrative analysis, not FEA"
+V02,0.543,177,1.49,8.2,"synthetic illustrative analysis, not FEA"
+V03,0.594,161,1.65,8.8,"synthetic illustrative analysis, not FEA"
+V04,0.645,148,1.81,9.3,"synthetic illustrative analysis, not FEA"

@@ -1,0 +1,5 @@
+From: buyer@demo-mobility.example
+To: sales@demo-plant.example
+Date: 2026-11-27T10:00:00+01:00
+Subject: RFQ-261127-01 | pilot and series damper
+Please quote our pilot order of 120 D-SD-620 rev C and series quantities 500 / 1000 / 2000 EA. Pilot delivery requested 2026-12-11; annual demand 4000 EA. Please confirm engineering feasibility, delivery and pricing by 2026-12-02. DAP, EUR, net 60. Use attached technical requirements. Please clarify warranty terms. No signed order yet.

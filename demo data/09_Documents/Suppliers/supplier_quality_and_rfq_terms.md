@@ -1,0 +1,2 @@
+# Supplier terms | demo
+RFQ requests price for 500 / 2000 / 5000 EA, EUR, tooling separately, sample/PPAP lead time and serial lead time separately, capacity/month, DAP, net 30, certificate of conformity and traceable lots, material/finish per drawing, change notification. Conditional/unapproved suppliers require QA qualification before order. No sourcing action without buyer approval; no award in demo.

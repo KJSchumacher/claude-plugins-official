@@ -1,0 +1,2 @@
+# CAPA-261118 | synthetic record
+NCR-261118-01. Initial theory: residual assembly oil, not a proven seal defect. Corrective action: clean fixture and verify visual inspection after wipe; three rechecked pieces passed on 19 Nov. No roughness test performed. Effectiveness check limited to three samples; no customer returns known as of 20 Nov. Closed by demo QA lead on 20 Nov; recurrence assessment remains open in a new case.

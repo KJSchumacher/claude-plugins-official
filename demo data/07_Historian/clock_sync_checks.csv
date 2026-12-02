@@ -1,0 +1,6 @@
+event,source,timestamp,reference
+F217 trip,Historian,2026-11-27T19:10:00+01:00,PLC demo event
+F217 trip,MES,2026-11-27T19:10:00+01:00,DT-1127-B-S2
+F217 trip,CMMS,2026-11-27T19:10:00+01:00,MWO-2711
+QA leak sample 1,QMS,2026-11-27T13:30:00+01:00,LEAK-1126-1
+QA leak sample 1,lab reference log,2026-11-27T13:30:02+01:00,G-BAL-01

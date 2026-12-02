@@ -1,0 +1,5 @@
+asset_id,description,line,work_center,location,manufacturer,model,serial,criticality,as_of
+EOL-A,Hydraulic damper force test bench,LINE-A,WC-A,Hall 1 / LINE-A,Demo Test Systems,DT-300,DEMO-EOL-A,HIGH,2026-11-28T06:00:00+01:00
+EOL-B,Hydraulic damper force test bench,LINE-B,WC-B,Hall 1 / LINE-B,Demo Test Systems,DT-300,DEMO-EOL-B,HIGH,2026-11-28T06:00:00+01:00
+QC-RA-01,Surface roughness bench,LAB,WC-QA,QA lab,Demo Instruments,DEMO,DEMO-QC-RA-01,MEDIUM,2026-11-28T06:00:00+01:00
+QC-LEAK-01,Endurance leak inspection bench,LAB,WC-QA,QA lab,Demo Instruments,DEMO,DEMO-QC-LEAK-01,MEDIUM,2026-11-28T06:00:00+01:00

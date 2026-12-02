@@ -1,0 +1,5 @@
+From: receiving@demo-customer.example
+To: quality@demo-plant.example
+Date: 2026-11-27T15:30:00+01:00
+Subject: LOT-1126-A-S1 trace confirmation
+Of the 40 units delivered under SHP-261126-1, eight are installed in assemblies, 32 remain in receiving. No field use known; installation count verified. Another ten on SHP-261126-2 are in transit. Please advise containment. This is trace confirmation, not evidence that every unit leaks.

@@ -1,0 +1,9 @@
+supplier_id,supplier_name,commodity,qualification,approved_part,contact,lead_days,terms
+SUP-01,Demo Precision Rods,piston rods,APPROVED,D-ROD-14,sales@demo-rods.example,14,DAP / net 30
+SUP-02,Demo Surface Components,piston rods,CONDITIONAL_PPAP,D-ROD-14,rfq@demo-surface.example,21,DAP / net 30
+SUP-03,Demo Motion Metals,piston rods,NOT_APPROVED,,rfq@demo-motion.example,28,FCA / net 30
+SUP-04,Demo Tube Works,tubes,APPROVED,commodity,sales@demo-supplier4.example,14,DAP / net 30
+SUP-05,Demo Sealing,seals,APPROVED,commodity,sales@demo-supplier5.example,14,DAP / net 30
+SUP-06,Demo Valve Systems,valves,APPROVED,commodity,sales@demo-supplier6.example,14,DAP / net 30
+SUP-07,Demo Fluids,oil,APPROVED,commodity,sales@demo-supplier7.example,14,DAP / net 30
+SUP-08,Demo Mounts,mounts,APPROVED,commodity,sales@demo-supplier8.example,14,DAP / net 30

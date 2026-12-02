@@ -1,0 +1,3 @@
+production_day,shift,part_number,part_revision,production_wo,lot_number,asset_id,line,operator_id,qty_good,qty_scrap,uom,planned_production_minutes,ideal_cycle_minutes,shift_start,shift_end,as_of
+2026-11-16,S1,D-SD-410,B, wo-1116-a-s1 ,LOT-1116-A-S1,EOL-A,LINE-A,OP-A1,136,3,EA,450,2.8,2026-11-16T06:00:00+01:00,2026-11-16T14:00:00+01:00,2026-11-28T06:00:00+01:00
+2026-11-16,S2,D-SD-410,B,WO-UNKNOWN,LOT-UNKNOWN,EOL-A,LINE-A,OP-A2,135,2,EA,450,2.8,2026-11-16T14:00:00+01:00,2026-11-16T22:00:00+01:00,2026-11-28T06:00:00+01:00

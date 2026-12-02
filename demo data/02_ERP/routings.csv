@@ -1,0 +1,9 @@
+part_number,part_revision,op_seq,operation,work_center,cell,setup_hours,run_time_per_unit,run_time_unit,uom
+D-SD-410,B,10,Component prep,WC-PREP,LINE-A,0.3,1.1,min,EA
+D-SD-410,B,20,Assembly / oil fill,WC-ASSY-A,LINE-A,0.4,2.2,min,EA
+D-SD-410,B,30,End of line functional test,WC-A,LINE-A,0.2,2.8,min,EA
+D-SD-410,B,40,Pack,WC-PACK,LINE-A,0.15,0.7,min,EA
+D-SD-620,C,10,Component prep,WC-PREP,LINE-B,0.3,1.1,min,EA
+D-SD-620,C,20,Assembly / oil fill,WC-ASSY-B,LINE-B,0.4,2.5,min,EA
+D-SD-620,C,30,End of line functional test,WC-B,LINE-B,0.2,3.1,min,EA
+D-SD-620,C,40,Pack,WC-PACK,LINE-B,0.15,0.7,min,EA
